@@ -2,6 +2,12 @@ cmake_minimum_required(VERSION 3.10)
 project(i3_snapshot)
 
 set(CMAKE_CXX_STANDARD 17)
+
+# lib/i3ipc++ asks for CMake 3.0, which CMake 4 no longer accepts. Build it
+# with the 3.5 policies unless the caller already chose a minimum.
+if(NOT DEFINED CMAKE_POLICY_VERSION_MINIMUM)
+  set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+endif()
 add_subdirectory(lib/i3ipc++)
 
 find_package(PkgConfig REQUIRED)
