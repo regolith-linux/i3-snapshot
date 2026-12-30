@@ -1,3 +1,19 @@
+i3-snapshot (1.1.2) bionic; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ rego-port-bot ]
+  * fix: build with CMake 4 without a packaging flag
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging from debian/ at upstream master 66d7363
+  * fedora: regenerate packaging with the updated generator
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:11 -0800
+
 i3-snapshot (1.1.1) bionic; urgency=medium
 
   [ rego-port-bot ]
